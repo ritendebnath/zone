@@ -1,0 +1,11 @@
+{
+  // Cloudflare Worker that serves the static page in ./site
+  "name": "zone",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./site"
+  },
+  "routes": [
+    { "pattern": "zone.ritendn.com", "custom_domain": true }
+  ]
+}

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zone of execution</title>
+<meta name="claude:search" content="A short summary and simple explainer of the zone of execution, a mental model of five levels: industry awareness, brand awareness, problem solving, strategy and execution. You pick one of 18 industries, click through a short story about it, then tap the line that sounds like you to see your level and one thing to do next. Blue opening band, then a white page with five hand-drawn circles. Also a quick career self-check.">
+<meta name="description" content="five levels between liking something and actually doing it. find out which one you're at.">
+<meta property="og:title" content="zone of execution"><meta property="og:description" content="five levels between liking something and actually doing it. find out which one you're at."><meta property="og:url" content="https://zone.ritendn.com/"><meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f3f3f3);--soft:light-dark(#5f5f5f,#b0b0b0);--line:light-dark(#d9d9d9,#3a3a3a);--blue:#0026f5;--mark:light-dark(#0026f5,#93a4ff);--tint:light-dark(#e3e8ff,#1b2560)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+header,section,footer{max-width:1000px;margin:auto;padding:0 20px}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.025em;margin:0 0 10px}
+h2{font-size:clamp(26px,3.6vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0 0 10px}
+p{margin:0 0 12px;max-width:60ch}.soft{color:var(--soft)}
+a{color:inherit;text-underline-offset:3px}
+button{font:500 16px/1.35 ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:9px 15px;cursor:pointer}
+button:hover{border-color:var(--ink)}button:disabled{opacity:.35;cursor:default}
+button.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+svg{display:block;width:100%;height:auto}
+.you{transition:transform .6s cubic-bezier(.3,.8,.3,1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>try{const t=localStorage.getItem("zone-theme");if(t=="dark"||t=="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<style>
+#top{background:var(--blue);color:#fff;position:relative}
+#mode{position:absolute;top:14px;right:max(14px,calc(50% - 480px));width:44px;padding:0;display:grid;place-items:center;background:transparent;color:#fff;border-color:#fff}#mode svg{width:20px}
+#top header{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px 56px;padding-block:clamp(36px,7vw,80px)}
+#top h1{font-size:clamp(38px,6vw,60px);margin-bottom:18px}
+#lead{font-size:clamp(20px,2.4vw,24px);line-height:1.35;font-weight:500;margin-bottom:24px}
+#top a{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border:1px solid #fff;border-radius:6px;font-size:16px;font-weight:500;text-decoration:none}
+#top a.w{background:#fff;color:#0026f5}#top :focus-visible{outline-color:#fff}
+#tl p:last-child{margin:0}
+#intro{padding-top:clamp(48px,7vw,80px)}#intro h2,#intro p{margin-bottom:8px}
+@media(max-width:679px){#top header{display:block;padding-top:68px}#tl{margin-top:30px}}
+</style>
+<div id="top"><button id="mode" aria-label="switch to dark mode" title="dark or light"></button><header>
+<div>
+<h1>zone of execution</h1>
+<p id="lead">it's the place where you stop learning about something and start doing it. that's where i want you to be.</p>
+<div class="row"><a class="w" href="#me">find my level</a><a href="https://ritendn.com/zone-of-execution" target="_blank" rel="noopener">read the full essay</a></div>
+</div>
+<div id="tl">
+<p>think of two people who want to learn how products get customers. one spends six months reading how canva and notion did it. the other builds something small and tries to get 100 people to pay for it.</p>
+<p>both are learning. but the second one hears no, sees what doesn't work, and runs into questions the first one would never think to ask. you often don't know what you need to learn until you start doing something.</p>
+<p>ai can give almost everyone a good answer now. what it can't give you is the judgement you build by trying things and living with what happened. that part is yours, and it's really hard to copy.</p>
+<p>reading, following companies and making plans are all useful. they also feel like progress, so it's easy to stay there for years. wherever you are today, try to get one level closer to doing it. it can be a small project. it still counts.</p>
+</div>
+</header></div>
+<section id="intro">
+<h2>the five levels</h2>
+<p class="soft">execution is in the middle. there are four levels around it. follow one person as they move in.</p>
+</section>
+
+<style>
+#walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:center;padding-top:12px}
+#map path{cursor:pointer}
+#card{min-height:330px}
+#lv{color:var(--mark);font-weight:500;margin:0 0 4px}
+#mean{font-size:20px}
+#story{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0 0}
+#ex{margin:0}#walk,#me{scroll-margin-top:8px}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#egs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:16px}
+#egs button{text-align:left;font-size:15px;padding:12px;min-height:88px;border-radius:10px;display:flex;flex-direction:column;gap:8px}#egs svg{width:22px;flex:none}
+#think{background:var(--tint);border-radius:16px 16px 16px 3px;padding:9px 15px;display:inline-block;margin:12px 0 0}
+#more{grid-column:1/-1;margin-top:36px}
+@media(max-width:859px){#egs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:679px){#walk{display:block}#map{max-width:150px;margin:0 0 12px}#mean{font-size:18px}#ex{font-size:17px}#story{margin-top:12px;padding:14px}#card{min-height:372px;margin-bottom:14px}#more{margin-top:52px}}
+@media(max-width:479px){#egs{grid-template-columns:repeat(2,minmax(0,1fr))}#egs button{flex-direction:row;align-items:center;min-height:62px;padding:9px 11px}}
+</style>
+<section id="walk" aria-label="the five levels">
+<div id="map"></div>
+<div>
+<div id="card" aria-live="polite">
+<p id="lv"></p><h2 id="name"></h2><p id="mean"></p>
+<div id="story"><p id="ex"></p><p id="think"></p></div>
+</div>
+<div class="row"><button id="next" class="main"></button><button id="back">back</button></div>
+</div>
+<div id="more"><h2>which industry do you know best?</h2><p class="soft">pick one and see the same five levels with it. picking one is level 1, so you've already started.</p><div id="egs"></div></div>
+</section>
+
+<style>
+#me{padding-top:clamp(64px,9vw,104px)}
+#opts{display:grid;gap:8px;margin:18px 0 0;max-width:640px}
+#opts button{text-align:left;font-size:18px;font-weight:400;padding:14px 16px}
+#ans{background:var(--blue);color:#fff;border-radius:12px;padding:clamp(22px,4vw,36px);margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:center;scroll-margin:16px}
+#ans[hidden]{display:none}#ans h2{margin-bottom:18px}#do{font-size:22px;line-height:1.35;font-weight:600}
+#ans button{background:#fff;color:#0026f5;border-color:#fff}#ans :focus-visible{outline-color:#fff}
+#shot img{display:block;width:100%;max-width:300px;margin-top:16px;border:1px solid #fff}
+@media(max-width:679px){#ans{display:block}#mini{max-width:170px;margin-bottom:18px}}
+</style>
+<section id="me">
+<h2>so, where are you?</h2>
+<p class="soft">think of the one thing you want to do. tap the line that sounds most like you today.</p>
+<div id="opts"></div>
+<div id="ans" hidden aria-live="polite">
+<div><p id="at" style="margin-bottom:4px"></p><h2 id="an"></h2><p style="margin-bottom:4px">do this next</p><p id="do"></p>
+<button id="save">save this as an image</button><p id="msg" role="status" style="margin:10px 0 0"></p><div id="shot"></div></div>
+<div id="mini"></div>
+</div>
+</section>
+
+<footer style="padding-block:72px 48px">
+<p>you don't have to stay at level 5 forever. you'll go back out to learn something, and that's fine. just come back and do something with it.</p>
+<p class="soft" style="font-size:16px">want a problem to start with? <a href="https://fueler.io/proof-of-work-ideas?ref=ritendn.com" target="_blank" rel="noopener">pick one from fueler</a>.</p>
+<p class="soft" style="font-size:16px">the people in the examples are made up. created by <a href="https://ritendn.com" target="_blank" rel="noopener">@ritendn</a></p>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const N=['industry awareness','brand awareness','problem solving','strategy','execution'];
+const MEAN=["you pick a field you're curious about.","you get to know the companies in that field.","you find a problem people have there, and you want to fix it.","you decide how you're going to fix it.","you actually do it. with permission, or without it."];
+const THINK=["i like this, but where do i start?","i know these brands now. but i'm only watching.","why hasn't anyone fixed this? i want to.","maybe i should plan a little more first.","it's not perfect, but someone is using it."];
+const EG={
+ food:{n:"food and restaurants",i:'<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/> <path d="M7 2v20"/> <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',s:[
+  "aman loves food. he wants to work in the food industry.",
+  "he looks at zomato, swiggy and domino's. he learns how zomato makes money.",
+  "his friends scroll through 40 biryani places and still can't decide. it bugs him. he wants to fix it.",
+  "his idea is a simpler restaurant card that shows only three things. he'll draw it this weekend.",
+  "he draws it and watches five friends use it. he fixes what confused them, then sends it to someone at zomato. nobody asked him to."]},
+ grocery:{n:"grocery and daily needs",i:'<path d="m15 11-1 9"/> <path d="m19 11-4-7"/> <path d="M2 11h20"/> <path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/> <path d="M4.5 15.5h15"/> <path d="m5 11 4-7"/> <path d="m9 11 1 9"/>',s:[
+  "pooja notices how her whole building now orders groceries on the phone.",
+  "she looks at blinkit, zepto and bigbasket. she learns how each one makes money on an order.",
+  "her mother always forgets one item and pays for delivery twice. pooja wants to fix that.",
+  "her idea is a small \"did you forget this?\" screen before you pay.",
+  "she draws it and tries it with her mother and four neighbours. two of them still miss it, so she makes it bigger and shares it online."]},
+ shopping:{n:"online shopping",i:'<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/> <path d="M3 6h18"/> <path d="M16 10a4 4 0 0 1-8 0"/>',s:[
+  "sara is curious about online shopping.",
+  "she looks at amazon, flipkart and meesho. she learns who sells on meesho and why.",
+  "her aunt sells clothes on meesho. her photos are blurry and nobody orders. sara wants to help.",
+  "her idea is three photo templates her aunt can use on her phone.",
+  "she makes them. her aunt uses them for a week. sara counts the orders and fixes the template that didn't work."]},
+ money:{n:"payments and banking",i:'<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/> <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>',s:[
+  "imran is interested in how people pay for things now.",
+  "he looks at phonepe, paytm and google pay. he learns what each one earns from.",
+  "his grandfather almost lost money to a fraud call. imran doesn't want that to happen to anyone else's.",
+  "his idea is a one minute video that older people can actually follow.",
+  "he records it on his phone and shows it to six older people. he cuts the part they didn't get, then shares it in his family groups."]},
+ invest:{n:"investing and insurance",i:'<path d="M3 3v16a2 2 0 0 0 2 2h16"/> <path d="m19 9-5 5-4-4-3 3"/>',s:[
+  "divya got her first salary and started wondering about investing.",
+  "she looks at zerodha, groww and lic. she learns what each one sells and who buys it.",
+  "her friends hear \"sip\" and change the topic. she wants to make it less scary.",
+  "her idea is to explain a sip like a gullak, in one page.",
+  "she writes it and gives it to five friends. three still have the same doubt, so she rewrites that part and posts it."]},
+ education:{n:"education",i:'<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/> <path d="M22 10v6"/> <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',s:[
+  "kabir wants to do something in education.",
+  "he looks at duolingo, unacademy and physics wallah. he learns how each one keeps students coming back.",
+  "his sister broke a 90 day streak on duolingo and never opened it again. he wants to fix that.",
+  "his idea is one screen that welcomes you back, so you don't feel bad about the days you missed.",
+  "he designs it and shows it to five people who quit. he changes the words they didn't like, then posts it online."]},
+ travel:{n:"travel and hotels",i:'<path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/> <path d="m9 15-1-1"/> <path d="m15 15 1-1"/> <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/> <path d="m8 19-2 3"/> <path d="m16 19 2 3"/>',s:[
+  "meera loves planning trips for her friends.",
+  "she looks at irctc, makemytrip and redbus. she learns where each one makes its money.",
+  "her cousin couldn't understand wl, rac and cnf on his train ticket. she wants to make that simple.",
+  "her idea is one picture that explains all three.",
+  "she draws it and shows it to ten people at the station. she fixes the part they asked about, then shares it."]},
+ rides:{n:"local transport",i:'<path d="M4 6 2 7"/> <path d="M10 6h4"/> <path d="m22 7-2-1"/> <rect width="16" height="16" x="4" y="3" rx="2"/> <path d="M4 11h16"/> <path d="M8 15h.01"/> <path d="M16 15h.01"/> <path d="M6 19v2"/> <path d="M18 21v-2"/>',s:[
+  "arjun takes the bus every day and thinks a lot about how his city moves.",
+  "he looks at ola, namma yatri and chalo. he learns how drivers earn on each one.",
+  "new people at his stop never know which bus to take. they always ask him. he wants to solve it.",
+  "his idea is a clear list of five routes, with every stop on it.",
+  "he makes it and asks the shop at the stop if he can put it up. they say yes. he watches who uses it and adds the stop people keep asking for."]},
+ health:{n:"health and medicine",i:'<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/> <path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>',s:[
+  "neha wants to work in healthcare.",
+  "she looks at practo, 1mg and apollo 24/7. she learns what people use each one for.",
+  "her father got a blood test report and couldn't understand any of it. she wants to make that easier.",
+  "her idea is a one page report in plain words that still says \"ask your doctor\".",
+  "she makes one sample and asks a doctor to check it. then she shows it to five parents and fixes the parts they didn't get."]},
+ beauty:{n:"beauty and personal care",i:'<path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/> <path d="M20 3v4"/> <path d="M22 5h-4"/> <path d="M4 17v2"/> <path d="M5 18H3"/>',s:[
+  "zoya spends a lot of time watching skincare videos.",
+  "she looks at nykaa, minimalist and mamaearth. she learns how each one talks to its buyers.",
+  "her roommate keeps mixing up her day and night products. zoya wants to fix that.",
+  "her idea is a simple day and night label for the bottles.",
+  "she prints them and her roommate uses them for two weeks. she changes the colours that looked too similar, then sends the design to one brand."]},
+ fashion:{n:"fashion and accessories",i:'<path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/>',s:[
+  "rohan likes clothes and notices what everyone is wearing.",
+  "he looks at myntra, zudio and bata. he learns why zudio can sell so cheap.",
+  "size m is different in every brand. he's returned three shirts this month. he wants to fix it.",
+  "his idea is to measure five shirts and make one simple size guide.",
+  "he makes it and four friends order using it. one shirt still doesn't fit, so he corrects that size and posts the guide."]},
+ fmcg:{n:"snacks, tea and packaged food",i:'<path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/> <path d="M8.5 8.5v.01"/> <path d="M16 15.5v.01"/> <path d="M12 12v.01"/> <path d="M11 17v.01"/> <path d="M7 14v.01"/>',s:[
+  "tara grew up in a home that takes its tea and snacks seriously.",
+  "she looks at amul, parle-g and paper boat. she learns how much of it is really about memory.",
+  "there's a summer drink from her town that nobody her age knows. she wants people to remember it.",
+  "her idea is to write its story and design one pack for it.",
+  "she makes both and shows them to her grandmother, who corrects two things. then she posts it and tags paper boat."]},
+ electronics:{n:"phones and electronics",i:'<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/> <path d="M12 18h.01"/>',s:[
+  "ravi likes technology, mostly phones.",
+  "he looks at samsung, xiaomi and boat. he learns who buys from each one.",
+  "his mother finds her phone confusing and calls him for help every week. he wants to solve it.",
+  "his idea is a home screen with only six big buttons.",
+  "she says yes, so he sets it up on her phone. a week later he checks what she still calls him about, and changes that."]},
+ telecom:{n:"mobile and internet",i:'<path d="M12 20h.01"/> <path d="M2 8.82a15 15 0 0 1 20 0"/> <path d="M5 12.859a10 10 0 0 1 14 0"/> <path d="M8.5 16.429a5 5 0 0 1 7 0"/>',s:[
+  "farhan is the person everyone calls when the wifi stops working.",
+  "he looks at jio, airtel and vi. he learns how recharge plans are priced.",
+  "his neighbour can't choose between 20 plans and always picks the wrong one. farhan wants to make it easy.",
+  "his idea is three questions that lead you to one plan.",
+  "he writes it as a small form and ten people try it. one question confuses everyone, so he rewrites it and shares the link."]},
+ media:{n:"entertainment",i:'<rect width="18" height="18" x="3" y="3" rx="2"/> <path d="M7 3v18"/> <path d="M3 7.5h4"/> <path d="M3 12h18"/> <path d="M3 16.5h4"/> <path d="M17 3v18"/> <path d="M17 7.5h4"/> <path d="M17 16.5h4"/>',s:[
+  "isha watches everything and always has an opinion about it.",
+  "she looks at youtube, netflix and spotify. she learns how a youtube channel earns.",
+  "a teacher in her town makes great videos and gets 40 views. isha really wants more people to find him.",
+  "her idea is to redo his three best thumbnails and titles.",
+  "she asks him first and he says yes. they change them, wait a week and check the views. one gets worse, so they try that one again."]},
+ auto:{n:"bikes, cars and EVs",i:'<circle cx="18.5" cy="17.5" r="3.5"/> <circle cx="5.5" cy="17.5" r="3.5"/> <circle cx="15" cy="5" r="1"/> <path d="M12 17.5V14l-3-3 4-3 2 3h2"/>',s:[
+  "vikram can talk about bikes for hours.",
+  "he looks at ather, ola electric and hero. he learns why people pick one over the other.",
+  "his uncle wants an electric scooter but worries about charging in a small town. vikram wants to clear that up.",
+  "his idea is a map of every charging point in the town.",
+  "he rides around and makes it. his uncle finds one that's closed, so he updates the map and shares it in a local group."]},
+ jobs:{n:"jobs and home services",i:'<path d="M12 12h.01"/> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/> <path d="M22 13a18.15 18.15 0 0 1-20 0"/> <rect width="20" height="14" x="2" y="6" rx="2"/>',s:[
+  "ananya is helping her friends look for jobs and has started noticing how it all works.",
+  "she looks at naukri, linkedin and internshala. she learns that companies are often the ones who pay.",
+  "her friend's profile only says \"hardworking and sincere\". nobody replies to him. she wants to change that.",
+  "her idea is to rewrite it with three things he has actually done.",
+  "they rewrite it together and he applies to ten places. she sees which ones reply, and fixes the first line."]},
+ farm:{n:"farming and rural business",i:'<path d="M7 20h10"/> <path d="M10 20c5.5-2.5.8-6.4 3-10"/> <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/> <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/>',s:[
+  "suresh comes from a farming family and wants to stay close to it.",
+  "he looks at dehaat, agrostar and ninjacart. he learns how each one works with farmers.",
+  "his father never knows if he should sell his tomatoes today or wait. suresh wants to help him decide.",
+  "his idea is to write down the market price every day for a week and make a simple chart.",
+  "he makes it and his father uses it before the next sale. he asks for one more market to be added, so suresh adds it."]}};
+const ME=[
+ ["i don't know what i want to do yet",-1,"pick one field you already notice in your daily life. food, phones, clothes, anything. just one."],
+ ["i like a field, but i don't really know the companies in it",0,"pick three companies in that field. find out how each one makes money."],
+ ["i know the companies, but i only follow them from outside",1,"ask three people who use one of them what annoys them the most."],
+ ["i've found a problem i want to fix",2,"write three lines. who has this problem, what you'll make for them, and what you'll do first."],
+ ["i have a plan, but i haven't started",3,"do the smallest part of it this week, and show it to one person."],
+ ["i've made something and people have seen it",4,"ask one of them what confused them. fix that, and show it again."]];
+
+const C=300,R=[268,222,176,128,74],MID=[245,199,152,101,0],LY=[231,185,138,91];
+const blob=(r,s)=>{let d='';for(let a=0;a<360;a+=2){const t=a*Math.PI/180,k=r*(1+.011*Math.sin(2*t+s)+.007*Math.sin(3*t+s*2));d+=(a?'L':'M')+(C+k*Math.cos(t)).toFixed(1)+' '+(C+k*Math.sin(t)).toFixed(1)}return d+'Z'};
+const P={bg:'var(--bg)',ink:'var(--ink)',tint:'var(--tint)',core:'var(--blue)',on:'#fff'},Q={bg:'#0026f5',ink:'#fff',tint:'#4560ff',core:'#fff',on:'#0026f5'};
+const F='font-family="-apple-system,system-ui,Segoe UI,Helvetica,Arial,sans-serif"';
+const draw=(at,p,bare)=>{
+ let s=R.map((r,i)=>`<path d="${blob(r,i*1.7+.6)}" data-i="${i}" fill="${i==4?p.core:i==at?p.tint:p.bg}" stroke="${i==4?p.core:p.ink}" stroke-width="${bare?4:2.2}"/>`).join('');
+ if(!bare)s+=N.map((n,i)=>`<text x="300" y="${i==4?C-(at==4?40:-7):C-LY[i]}" text-anchor="middle" font-size="21" font-weight="600" fill="${i==4?p.on:p.ink}" stroke="${i==4?p.core:i==at?p.tint:p.bg}" stroke-width="8" stroke-linejoin="round" paint-order="stroke" pointer-events="none" ${F}>${n}</text>`).join('');
+ const a=140*Math.PI/180,r=at<0?296:MID[at],x=at==4?C:C+r*Math.cos(a),y=at==4?C+(bare?0:18):C+r*Math.sin(a),k=bare?5:4,q=bare?46:36;
+ return s+`<g class="you" pointer-events="none" style="transform:translate(${x.toFixed(1)}px,${y.toFixed(1)}px)"><circle r="${q}" fill="${at==4?p.on:p.core}" stroke="${p.bg}" stroke-width="4"/><g transform="translate(0 -1) scale(${k})" fill="none" stroke="${at==4?p.core:p.on}" stroke-width="1.5" stroke-linecap="round"><circle cy="-4.4" r="2"/><path d="M0-2.4V1.6L-2.4 5.6M0 1.6L2.4 5.6"/></g></g>`};
+const paint=(id,at,p,bare)=>{const b=$(id),o=b.querySelector('.you'),f=o&&o.style.transform;
+ b.innerHTML=`<svg viewBox="20 20 560 560" role="img" aria-label="five circles, one inside the other. you are ${at<0?'outside them':'in '+N[at]}">${draw(at,p,bare)}</svg>`;
+ if(f){const y=b.querySelector('.you'),t=y.style.transform;y.style.transform=f;y.getBoundingClientRect();y.style.transform=t}};
+
+let S={l:0,e:'food',m:null};
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const small=matchMedia('(max-width:679px)');
+const go=el=>el.scrollIntoView({behavior:calm.matches?'auto':'smooth',block:'nearest'});
+const walk=()=>{const l=S.l;paint('map',l,P,small.matches);
+ $('lv').textContent=`level ${l+1} of 5`;$('name').textContent=N[l];$('mean').textContent=MEAN[l];$('ex').textContent=EG[S.e].s[l];$('think').textContent='"'+THINK[l]+'"';
+ $('next').textContent=l==4?'now find your level':'next level';$('back').disabled=!l;
+ $('egs').innerHTML=Object.keys(EG).map(k=>`<button aria-pressed="${k==S.e}" data-k="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${EG[k].i}</svg>${EG[k].n}</button>`).join('')};
+const me=()=>{$('opts').innerHTML=ME.map((m,i)=>`<button data-i="${i}" aria-pressed="${i===S.m}">${m[0]}</button>`).join('');
+ $('ans').hidden=S.m==null;if(S.m==null)return;const m=ME[S.m];
+ $('at').textContent=m[1]<0?'you haven\'t entered the circles yet':`you're at level ${m[1]+1} of 5`;$('an').textContent=m[1]<0?"that's okay":N[m[1]];$('do').textContent=m[2];$('msg').textContent='';$('shot').innerHTML='';paint('mini',m[1],Q,1)};
+$('next').onclick=()=>{if(S.l==4)$('me').scrollIntoView({behavior:calm.matches?'auto':'smooth'});else{S.l++;walk()}};
+$('back').onclick=()=>{S.l--;walk();if(!S.l)$('next').focus()};
+$('map').onclick=e=>{const p=e.target.closest('[data-i]');if(p){S.l=+p.dataset.i;walk()}};
+$('egs').onclick=e=>{const t=e.target.closest('[data-k]'),k=t&&t.dataset.k;if(k){S.e=k;S.l=0;walk();$('walk').scrollIntoView({behavior:calm.matches?'auto':'smooth'});$('egs').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
+$('opts').onclick=e=>{const i=e.target.dataset.i;if(i){S.m=+i;me();$('opts').children[i].focus({preventScroll:true});go($('ans'))}};
+
+const wrap=(t,n)=>{const o=[''];t.split(' ').forEach(w=>{const j=(o[o.length-1]+' '+w).trim();j.length>n?o.push(w):o[o.length-1]=j});return o};
+$('save').onclick=async()=>{try{
+ const m=ME[S.m],T=(x,y,z,w,t)=>`<text x="${x}" y="${y}" font-size="${z}" font-weight="${w}" fill="#fff" ${F}>${t}</text>`;
+ const v=`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350"><rect width="1080" height="1350" fill="#0026f5"/>${T(72,112,34,400,m[1]<0?"i'm outside the circles":`i'm at level ${m[1]+1} of 5`)}${T(72,184,62,700,m[1]<0?'not started yet':N[m[1]])}<g transform="translate(155 222) scale(1.375) translate(-20 -20)">${draw(m[1],Q)}</g>${T(72,1062,30,400,'what i\'m doing next')}${wrap(m[2],48).map((l,i)=>T(72,1112+i*48,38,600,l)).join('')}${T(72,1300,26,400,'zone of execution')}<text x="1008" y="1300" text-anchor="end" font-size="26" fill="#fff" ${F}>@ritendn</text></svg>`;
+ const im=new Image();im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(v);await im.decode();
+ const c=document.createElement('canvas');c.width=1080;c.height=1350;c.getContext('2d').drawImage(im,0,0);const u=c.toDataURL('image/png');
+ $('shot').innerHTML='<img alt="your level and what to do next">';$('shot').firstChild.src=u;
+ let ok=false;try{if(window.claude&&claude.use){const d=await claude.use('downloads');if(d){await d.save({filename:'my-level.png',data:await new Promise(r=>c.toBlob(r,'image/png'))});ok=true}}else{const a=document.createElement('a');a.href=u;a.download='my-level.png';document.body.append(a);a.click();a.remove();ok=true}}catch(e){}
+ $('msg').textContent=ok?'here it is.':'press and hold, or right click, to save it.'}catch(e){$('msg').textContent="that didn't work here. a screenshot will do."}};
+
+small.addEventListener('change',()=>paint('map',S.l,P,small.matches));
+const root=document.documentElement,sys=matchMedia('(prefers-color-scheme:dark)');
+const dark=()=>root.dataset.theme?root.dataset.theme=='dark':sys.matches;
+const mode=()=>{const d=dark();$('mode').setAttribute('aria-label',d?'switch to light mode':'switch to dark mode');
+ $('mode').innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(d?'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>':'<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9"/>')+'</svg>'};
+$('mode').onclick=()=>{const t=dark()?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('zone-theme',t)}catch(e){}mode()};
+sys.addEventListener('change',mode);const themeWatch=new MutationObserver(mode);themeWatch.observe(root,{attributes:true,attributeFilter:['data-theme']});mode();
+const start=d=>{if(d&&EG[d.e]&&N[d.l])S=d;walk();me()};
+const hot=window.claude&&claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>S);
+start();if(hot&&hot.ready)hot.ready(d=>{if(d&&d.e)start(d)});
+}
+</script>
+</body>
+</html>
